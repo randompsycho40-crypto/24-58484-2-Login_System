@@ -32,6 +32,10 @@ I replaced OleDb with `System.Data.SqlClient` because the application is using S
 
 I kept the database connection string inside `App.config` instead of writing it separately in every form. This makes the connection easier to manage because if the server name or database name needs to be changed, I only need to update it in one place.
 
+### System.Configuration Reference
+
+I added the System.Configuration reference because the application reads the database connection string from App.config using ConfigurationManager.
+
 ### Parameters
 
 I used `@username` and `@password` as parameters in the SQL queries. They are used to send the username and password entered by the user to the database without directly putting the input inside the SQL query. This also helps make the queries safer and reduces the risk of SQL injection.
